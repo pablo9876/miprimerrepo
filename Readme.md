@@ -1,1 +1,1 @@
-# Mi primer arcihvo para curso Git
+# Mi primer arcihvo para curso Git en Github
